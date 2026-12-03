@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion, useInView } from 'framer-motion'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type ElementType } from 'react'
 import { supabase } from '../lib/supabase'
 import Hero from '../components/Hero'
 import './Home.css'
@@ -21,7 +21,7 @@ function FadeUp({
   duration?: number
   className?: string
   style?: React.CSSProperties
-  as?: keyof JSX.IntrinsicElements
+  as?: ElementType
 }) {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-70px' })
@@ -183,42 +183,6 @@ function GoogleReviewsWidget() {
 
   return <div className="wewidget-container" data-review-widget={WEWIDGET_ID} />
 }
-
-const podcasts = [
-  {
-    title: "La mémoire du corps",
-    platform: "Spotify",
-    duration: "48 min",
-    href: "#",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
-      </svg>
-    )
-  },
-  {
-    title: "Psychogénéalogie : les héritages invisibles",
-    platform: "Apple Podcasts",
-    duration: "1h02",
-    href: "#",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path d="M5.34 0A5.328 5.328 0 000 5.34v13.32A5.328 5.328 0 005.34 24h13.32A5.328 5.328 0 0024 18.66V5.34A5.328 5.328 0 0018.66 0zm6.525 2.568c2.336 0 4.448.902 6.056 2.587 1.272 1.272 1.912 2.619 2.264 4.392.12.6.12 2.208.007 2.832a9.78 9.78 0 01-1.8 4.116c-1.656 2.304-4.38 3.696-7.2 3.696-2.892 0-5.58-1.464-7.236-3.912-.72-1.056-1.212-2.28-1.476-3.72-.12-.66-.12-2.28 0-2.94a9.756 9.756 0 013.54-6.144 9.588 9.588 0 015.845-1.907zm-.024 1.6a8.135 8.135 0 00-6.228 2.952 8.164 8.164 0 00-1.716 7.584c.888 3.24 3.78 5.568 7.152 5.784 4.164.264 7.752-2.784 8.136-6.948.384-4.14-2.784-7.872-7.02-8.304a8.45 8.45 0 00-.324-.068zM12 7.9c1.548 0 2.808 1.26 2.808 2.808S13.548 13.516 12 13.516s-2.808-1.26-2.808-2.808S10.452 7.9 12 7.9zm0 7.22c2.04 0 3.9.936 5.148 2.424a7.776 7.776 0 01-10.296 0C8.1 16.056 9.96 15.12 12 15.12z" />
-      </svg>
-    )
-  },
-  {
-    title: "Le corps parle : symptômes et sens",
-    platform: "YouTube",
-    duration: "55 min",
-    href: "https://youtu.be/",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z" />
-      </svg>
-    )
-  }
-]
 
 // ── page ─────────────────────────────────────────────────────────────────────
 export default function Home() {

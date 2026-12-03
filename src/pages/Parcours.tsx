@@ -14,8 +14,6 @@ export default function Parcours() {
           <a href="mailto:sophiejacquetaudebert@gmail.com">
             sophiejacquetaudebert@gmail.com
           </a>
-        </div>
-        <div className="topbar__right">
           <a
             href="https://www.instagram.com/scommesimplicite"
             target="_blank"
@@ -28,8 +26,10 @@ export default function Parcours() {
               <circle cx="12" cy="12" r="4" />
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
             </svg>
-            Instagram
           </a>
+        </div>
+        <div className="topbar__right">
+          <span>16, rue des Cognots, 89400 Ormoy</span>
           {/*<a
             href="https://linkedin.com"
             target="_blank"
