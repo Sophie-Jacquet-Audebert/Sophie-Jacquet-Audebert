@@ -262,11 +262,11 @@ export default function Pratiques() {
           {/* 2ème paragraphe sorti de la bulle grise */}
           <div className="pratiques-intro">
             <p className="pratiques-intro__text">
-              Le spectre de mes formations additionnelles est vaste. Ces approches
+              Le spectre de mes formations additionnelles est vaste.
               <br className="pratiques-intro__line-break" />
-              me permettent de considérer autant la matière que l’invisible, de prendre
+              Ces approches me permettent de considérer autant la matière que l’invisible,
               <br className="pratiques-intro__line-break" />
-              en charge les symptômes post-traumatiques ainsi que les fantômes familiaux,
+              de prendre en charge les symptômes post-traumatiques ainsi que les fantômes familiaux,
               <br className="pratiques-intro__line-break" />
               de considérer le «&nbsp;système&nbsp;» ainsi que le vibratoire, …
             </p>

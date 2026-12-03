@@ -1,20 +1,32 @@
 .pratiques-intro {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 1.5rem auto 3.5rem;
-  text-align: right;
+  text-align: left;
   color: var(--color-text-soft);
-  padding: 1.5rem 2rem;
-  border: 1px solid var(--color-rose-light);
-  border-radius: 1.25rem;
-  background: rgba(247, 183, 211, 0.12);
+  padding: 1.5rem 2rem 1.5rem 2.75rem;
+  border-radius: 1.5rem 1.5rem 1.5rem 0.25rem;
+  background-color: #fd007640;
+  position: relative;
+}
+
+.pratiques-intro::before {
+  content: '“';
+  position: absolute;
+  top: 1.75rem;
+  left: 0.75rem;
+  color: rgba(141, 147, 149, 0.6);
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  line-height: 0;
 }
 
 .pratiques-intro__text {
   font-family: var(--font-heading);
   font-style: italic;
-  font-size: clamp(1.2rem, 2vw, 1.75rem);
-  line-height: 1.7;
-  font-weight: 500;
+  font-size: clamp(1.05rem, 1.5vw, 1.4rem);
+  line-height: 1.6;
+  font-weight: 800;
+  letter-spacing: 0.04em;
   color: var(--color-text-soft);
   margin: 0;
 }
@@ -25,7 +37,11 @@
   }
 
   .pratiques-intro {
-    padding: 1.25rem;
+    padding: 1.5rem 1.25rem;
+  }
+
+  .pratiques-intro::before {
+    display: none;
   }
 }
 
