@@ -310,7 +310,7 @@ export default function Actualites() {
               <ul className="inspiration-list">
                 <li>
                   <a href="https://www.netflix.com/search?q=le%20chemin%20de%20l%27olivier" target="_blank" rel="noopener noreferrer">
-                    <strong>Les chemins de l’olivier</strong>
+                    <strong>Le chemin de l’olivier</strong>
                     <span>Série Netflix · Le chemin de l’Olivier</span>
                   </a>
                 </li>

@@ -101,7 +101,7 @@ export default function Contact() {
             </svg>
             Instagram
           </a>
-          <a 
+          {/*<a 
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
@@ -114,7 +114,7 @@ export default function Contact() {
               <circle cx="4" cy="4" r="2" />
             </svg>
             LinkedIn
-          </a>
+          </a>*/}
         </div>
       </div>
 
@@ -173,6 +173,14 @@ export default function Contact() {
                 <address className="contact-info__address">
                   189, rue du Faubourg Saint-Denis<br />
                   75010 Paris
+                </address>
+              </div>
+
+              <div className="contact-info__block">
+                <span className="contact-info__label">Maison</span>
+                <address className="contact-info__address">
+                  16, rue des Cognots<br />
+                  89400 Ormoy
                 </address>
               </div>
 
