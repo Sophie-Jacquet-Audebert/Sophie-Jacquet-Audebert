@@ -424,39 +424,41 @@ export default function Home() {
         </div>
       </RoundedSection>
 
-      {/* PODCASTS */}
-      <RoundedSection className="section podcasts-section">
-        <div className="container">
-          <div className="section__header">
-            <span className="section__label">Médias</span>
-            <FadeUp as="h2" className="section__title" duration={1.3}>
-              Podcasts &amp; interventions
-            </FadeUp>
-            <div className="divider"></div>
-            <p className="section__subtitle">
-              Retrouvez Sophie dans des émissions et podcasts où elle partage
-              ses réflexions sur la psychologie et le mieux-être.
-            </p>
-          </div>
-          <div className="podcasts-list">
-            {podcasts.map((p, i) => (
-              <a key={i} href={p.href} className="podcast-item" target="_blank" rel="noopener noreferrer">
-                <div className="podcast-item__platform">{p.icon}</div>
-                <div className="podcast-item__content">
-                  <h3 className="podcast-item__title">{p.title}</h3>
-                  <span className="podcast-item__meta">{p.platform} · {p.duration}</span>
-                </div>
-                <div className="podcast-item__play">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    <circle cx="12" cy="12" r="10" />
-                    <polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none" />
-                  </svg>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-      </RoundedSection>
+      {/*
+  PODCASTS
+  <RoundedSection className="section podcasts-section">
+    <div className="container">
+      <div className="section__header">
+        <span className="section__label">Médias</span>
+        <FadeUp as="h2" className="section__title" duration={1.3}>
+          Podcasts &amp; interventions
+        </FadeUp>
+        <div className="divider"></div>
+        <p className="section__subtitle">
+          Retrouvez Sophie dans des émissions et podcasts où elle partage
+          ses réflexions sur la psychologie et le mieux-être.
+        </p>
+      </div>
+      <div className="podcasts-list">
+        {podcasts.map((p, i) => (
+          <a key={i} href={p.href} className="podcast-item" target="_blank" rel="noopener noreferrer">
+            <div className="podcast-item__platform">{p.icon}</div>
+            <div className="podcast-item__content">
+              <h3 className="podcast-item__title">{p.title}</h3>
+              <span className="podcast-item__meta">{p.platform} · {p.duration}</span>
+            </div>
+            <div className="podcast-item__play">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <circle cx="12" cy="12" r="10" />
+                <polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </RoundedSection>
+*/}
 
       {/* CONTACT CTA */}
       <RoundedSection className="section section--alt contact-cta">
