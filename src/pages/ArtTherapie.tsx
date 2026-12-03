@@ -24,9 +24,8 @@ export default function ArtTherapie() {
         <div className="container">
           <div className="practice-detail-grid">
             <article className="practice-detail__content">
-              <h1>L’art-thérapie, mes racines.</h1>
               <p className="practice-detail__lead">
-                Je suis avant tout une enlumineuse, emportée par la couleur, la beauté, la quête d’équilibre, partout
+                L’art-thérapie, mes racines. Je suis avant tout une enlumineuse, emportée par la couleur, la beauté, la quête d’équilibre, partout
               </p>
               <p>
                 Si l’art thérapie peut être une thérapie à part entière, elle est, dans ma pratique, un outil comme un autre, utilisé quand le besoin s’en fait ressentir.
@@ -41,11 +40,11 @@ export default function ArtTherapie() {
                 L’art-thérapie est un voyage à travers soi-même, pertinent à tous les âges de la vie.
 
               </p>
+              <p>La créativité sauve.</p>
               <blockquote className="practice-detail__quote">
                 "Un outil précieux permettant d'accéder à la personne et ses fonctionnements 
                 en dépassant la barrière du contrôle, en deçà de la parole."
               </blockquote>
-              <h1>La créativité sauve.</h1>
               <section className="art-therapy-testimonial" aria-labelledby="loulou-testimonial-title">
                 <h2 id="loulou-testimonial-title">LOULOU</h2>
                 <p className="art-therapy-testimonial__age"><em>(14 ans. 9 ans lors du suivi)</em></p>

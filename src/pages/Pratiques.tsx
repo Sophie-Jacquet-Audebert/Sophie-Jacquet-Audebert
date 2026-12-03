@@ -195,7 +195,7 @@ export default function Pratiques() {
             </svg>
             Instagram
           </a>
-          <a 
+          {/*<a 
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
@@ -208,7 +208,7 @@ export default function Pratiques() {
               <circle cx="4" cy="4" r="2" />
             </svg>
             LinkedIn
-          </a>
+          </a>*/}
         </div>
       </div>
 
@@ -263,7 +263,12 @@ export default function Pratiques() {
           <div className="pratiques-intro">
             <p className="pratiques-intro__text">
               Le spectre de mes formations additionnelles est vaste.
-              Ces approches me permettent de considérer autant la matière que l’invisible, de prendre en charge les symptômes post-traumatiques ainsi que les fantômes familiaux, de considérer le «&nbsp;système&nbsp;» ainsi que le vibratoire, …
+              <br className="pratiques-intro__line-break" />
+              Ces approches me permettent de considérer autant la matière que l’invisible,
+              <br className="pratiques-intro__line-break" />
+              de prendre en charge les symptômes post-traumatiques ainsi que les fantômes familiaux,
+              <br className="pratiques-intro__line-break" />
+              de considérer le «&nbsp;système&nbsp;» ainsi que le vibratoire, …
             </p>
           </div>
 

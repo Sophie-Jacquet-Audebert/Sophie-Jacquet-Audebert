@@ -53,9 +53,9 @@
 
 .parcours-portrait__image {
   width: 100%;
-  height: 25rem;
+  height: 39rem;
   object-fit: cover;
-  object-position: center top;
+  object-position: center bottom;
   border: 1px solid rgba(228, 120, 48, 0.35);
 }
 
@@ -240,7 +240,7 @@
   }
 
   .parcours-portrait__image {
-    height: 28rem;
+    height: 35rem;
   }
 
   .parcours-aside {
