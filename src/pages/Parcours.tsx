@@ -30,7 +30,7 @@ export default function Parcours() {
             </svg>
             Instagram
           </a>
-          <a
+          {/*<a
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
@@ -43,7 +43,7 @@ export default function Parcours() {
               <circle cx="4" cy="4" r="2" />
             </svg>
             LinkedIn
-          </a>
+          </a>*/}
         </div>
       </div>
 
@@ -104,7 +104,7 @@ export default function Parcours() {
                     className="parcours-portrait__image"
                   />
                 </div>
-                <figcaption>Un chemin vers soi</figcaption>
+                <figcaption></figcaption>
               </figure>
 
               <div className="timeline-item">

@@ -195,7 +195,7 @@ export default function Pratiques() {
             </svg>
             Instagram
           </a>
-          <a 
+          {/*<a 
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
@@ -208,7 +208,7 @@ export default function Pratiques() {
               <circle cx="4" cy="4" r="2" />
             </svg>
             LinkedIn
-          </a>
+          </a>*/}
         </div>
       </div>
 

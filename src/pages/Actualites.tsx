@@ -56,7 +56,6 @@ Cette petite pause vous offre la possibilité de distinguer ce qui, du passé, p
 export default function Actualites() {
   const [workshops, setWorkshops] = useState<Workshop[]>(DEFAULT_WORKSHOPS)
   const [loading, setLoading] = useState(false)
-  const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
     let isMounted = true
@@ -73,13 +72,11 @@ export default function Actualites() {
         if (!isMounted) return
 
         if (error) {
-          setError(error.message)
           console.warn('Erreur de chargement articles Supabase, conservation des ateliers :', error.message)
         } else if (data && data.length > 0) {
           setWorkshops(data)
         }
       } catch (err) {
-        if (isMounted) setError('Connexion Supabase non disponible, ateliers affichés par défaut.')
         console.warn('Connexion Supabase non disponible, ateliers affichés par défaut.')
       } finally {
         if (isMounted) setLoading(false)
@@ -121,7 +118,7 @@ export default function Actualites() {
             </svg>
             Instagram
           </a>
-          <a
+          {/*<a
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
@@ -134,7 +131,7 @@ export default function Actualites() {
               <circle cx="4" cy="4" r="2" />
             </svg>
             LinkedIn
-          </a>
+          </a>*/}
         </div>
       </div>
 
@@ -186,10 +183,6 @@ export default function Actualites() {
         <div className="container">
           {loading && (
             <p className="actualites-status">Chargement des ateliers...</p>
-          )}
-
-          {!loading && error && (
-            <p className="actualites-status actualites-status--error">{error}</p>
           )}
 
           {!loading && workshops.length === 0 && (
