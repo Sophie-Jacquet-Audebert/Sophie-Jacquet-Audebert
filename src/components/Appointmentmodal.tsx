@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './AppointmentModal.css'
 import { supabase } from '../lib/supabase'
+import { Link } from 'react-router-dom'
 
 type Props = {
   open: boolean
@@ -50,6 +51,7 @@ export default function AppointmentModal({ open, onClose }: Props) {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [submitted, setSubmitted] = useState(false)
+  const [rgpdConsent, setRgpdConsent] = useState(false)
 
   if (!open) return null
 
@@ -58,6 +60,7 @@ export default function AppointmentModal({ open, onClose }: Props) {
     setForm(EMPTY_FORM)
     setError(null)
     setSubmitted(false)
+    setRgpdConsent(false)
   }
 
   const handleClose = () => {
@@ -73,7 +76,8 @@ export default function AppointmentModal({ open, onClose }: Props) {
   const canSubmit =
     form.prenom.trim() !== '' &&
     form.nom.trim() !== '' &&
-    form.email.trim() !== ''
+    form.email.trim() !== '' &&
+    rgpdConsent
 
   const today = new Date().toISOString().slice(0, 10)
 
@@ -292,6 +296,18 @@ export default function AppointmentModal({ open, onClose }: Props) {
                       à {form.heure}
                     </p>
                   </div>
+
+                  <label className="rgpd-consent">
+                    <input
+                      type="checkbox"
+                      checked={rgpdConsent}
+                      onChange={(e) => setRgpdConsent(e.target.checked)}
+                    />
+                    <span>
+                      J’accepte que mes données soient utilisées pour traiter ma demande de rendez-vous,
+                      conformément à la <Link to="/politique-de-confidentialite">politique de confidentialité</Link>.
+                    </span>
+                  </label>
                 </div>
               )}
 

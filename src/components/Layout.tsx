@@ -2,6 +2,7 @@ import { Outlet } from 'react-router-dom'
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import Footer from './Footer'
+import CookieBanner from './CookieBanner'
 
 // Composant pour gérer le scroll to top
 function ScrollToTop() {
@@ -25,6 +26,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <CookieBanner />
     </>
   )
 }

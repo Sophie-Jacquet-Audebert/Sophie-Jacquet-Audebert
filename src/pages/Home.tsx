@@ -677,6 +677,14 @@ function ContactForm() {
         />
       </div>
 
+      <label className="rgpd-consent">
+        <input type="checkbox" name="rgpdConsent" required />
+        <span>
+          J’accepte que mes données soient utilisées pour répondre à ma demande,
+          conformément à la <Link to="/politique-de-confidentialite">politique de confidentialité</Link>.
+        </span>
+      </label>
+
       <button
         type="submit"
         className="btn btn--primary"

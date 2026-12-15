@@ -349,6 +349,29 @@ export default function Contact() {
                       required
                     ></textarea>
                   </div>
+                  <div className="form-group">
+                    <input
+                      type="checkbox"
+                      name="consent"
+                      className="form-checkbox"
+                      id="consent"
+                      required
+                    />
+                    <label htmlFor="consent" className="form-label form-label--checkbox">
+                      J'ai bien pris connaissance de la politique de confidentialité et j'accepte le traitement de mes données.
+                    </label>
+                  </div>
+                  <label className="rgpd-consent">
+                    <input type="checkbox" name="rgpdConsent" required />
+                    <span>
+                      J’accepte que mes données soient utilisées pour répondre à ma demande,
+                      conformément à la <Link to="/politique-de-confidentialite">politique de confidentialité</Link>.
+                    </span>
+                  </label>
+                  <p className="contact-form-full__privacy">
+                    Vos informations restent strictement confidentielles et ne sont jamais transmises à des tiers. 
+                    Conformément au RGPD, vous disposez d'un droit d'accès et de suppression de vos données.
+                  </p>
                   <button
                     type="submit"
                     className="btn btn--primary"
@@ -357,10 +380,6 @@ export default function Contact() {
                   >
                     {loading ? 'Envoi en cours…' : 'Envoyer mon message'}
                   </button>
-                  <p className="contact-form-full__privacy">
-                    Vos informations restent strictement confidentielles et ne sont jamais transmises à des tiers. 
-                    Conformément au RGPD, vous disposez d'un droit d'accès et de suppression de vos données.
-                  </p>
                 </form>
               )}
             </div>
