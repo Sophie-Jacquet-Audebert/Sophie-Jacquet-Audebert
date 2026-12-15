@@ -85,9 +85,7 @@ export default function Contact() {
           <a href="mailto:sophiejacquetaudebert@gmail.com">
             sophiejacquetaudebert@gmail.com
           </a>
-        </div>
-        <div className="topbar__right">
-          <a 
+          <a
             href="https://www.instagram.com/scommesimplicite"
             target="_blank"
             rel="noopener noreferrer"
@@ -99,8 +97,10 @@ export default function Contact() {
               <circle cx="12" cy="12" r="4" />
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
             </svg>
-            Instagram
           </a>
+        </div>
+        <div className="topbar__right">
+          <span>16, rue des Cognots, 89400 Ormoy</span>
           {/*<a 
             href="https://linkedin.com"
             target="_blank"
@@ -349,6 +349,29 @@ export default function Contact() {
                       required
                     ></textarea>
                   </div>
+                  <div className="form-group">
+                    <input
+                      type="checkbox"
+                      name="consent"
+                      className="form-checkbox"
+                      id="consent"
+                      required
+                    />
+                    <label htmlFor="consent" className="form-label form-label--checkbox">
+                      J'ai bien pris connaissance de la politique de confidentialité et j'accepte le traitement de mes données.
+                    </label>
+                  </div>
+                  <label className="rgpd-consent">
+                    <input type="checkbox" name="rgpdConsent" required />
+                    <span>
+                      J’accepte que mes données soient utilisées pour répondre à ma demande,
+                      conformément à la <Link to="/politique-de-confidentialite">politique de confidentialité</Link>.
+                    </span>
+                  </label>
+                  <p className="contact-form-full__privacy">
+                    Vos informations restent strictement confidentielles et ne sont jamais transmises à des tiers. 
+                    Conformément au RGPD, vous disposez d'un droit d'accès et de suppression de vos données.
+                  </p>
                   <button
                     type="submit"
                     className="btn btn--primary"
@@ -357,10 +380,6 @@ export default function Contact() {
                   >
                     {loading ? 'Envoi en cours…' : 'Envoyer mon message'}
                   </button>
-                  <p className="contact-form-full__privacy">
-                    Vos informations restent strictement confidentielles et ne sont jamais transmises à des tiers. 
-                    Conformément au RGPD, vous disposez d'un droit d'accès et de suppression de vos données.
-                  </p>
                 </form>
               )}
             </div>

@@ -1,9 +1,10 @@
 .pratiques-intro {
-  max-width: 1100px;
-  margin: 1.5rem auto 3.5rem;
+  width: fit-content;
+  max-width: min(76%, 820px);
+  margin: 1.5rem -6rem 3.5rem auto;
   text-align: left;
   color: var(--color-text-soft);
-  padding: 1.5rem 2rem 1.5rem 2.75rem;
+  padding: 1.25rem 1.75rem 1.25rem 2.5rem;
   border-radius: 1.5rem 1.5rem 1.5rem 0.25rem;
   background-color: #fd007640;
   position: relative;
@@ -23,10 +24,10 @@
 .pratiques-intro__text {
   font-family: var(--font-heading);
   font-style: italic;
-  font-size: clamp(1.05rem, 1.5vw, 1.4rem);
-  line-height: 1.6;
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.55;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   color: var(--color-text-soft);
   margin: 0;
 }
@@ -37,6 +38,8 @@
   }
 
   .pratiques-intro {
+    width: 100%;
+    max-width: 100%;
     padding: 1.5rem 1.25rem;
   }
 
@@ -208,7 +211,7 @@
 @media (max-width: 900px) {
   .pratiques-intro {
     text-align: left;
-    margin: 1.5rem auto 2.5rem;
+    margin: 1.5rem 0 2.5rem auto;
   }
 
   .pratique-item,

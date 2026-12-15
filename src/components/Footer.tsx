@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useState } from 'react' // Ajout de l'import useState
 import './Footer.css'
 import AppointmentModal from '../components/Appointmentmodal' // Ajout de l'import du modal
+import { openCookiePreferences } from './CookieBanner'
 
 export default function Footer() {
   const [isModalOpen, setIsModalOpen] = useState(false) // Ajout de l'état
@@ -67,9 +68,11 @@ export default function Footer() {
           <p className="footer__legal">
             © {new Date().getFullYear()} Sophie Jacquet-Audebert · Psychologue clinicienne · Paris 10ème
           </p>
-          <p className="footer__legal footer__legal--right">
-            Consultation en cabinet et à distance (Zoom, FaceTime)
-          </p>
+          <nav className="footer__legal-links" aria-label="Informations légales">
+            <Link to="/mentions-legales">Mentions légales</Link>
+            <Link to="/politique-de-confidentialite">Confidentialité</Link>
+            <button type="button" onClick={openCookiePreferences}>Cookies</button>
+          </nav>
         </div>
       </footer>
 

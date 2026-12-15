@@ -15,6 +15,8 @@ import PsychologieClinique from './pages/PsychologieClinique'
 import ArtTherapie from './pages/ArtTherapie'
 import MemoireCellulaire from './pages/MemoireCellulaire'
 import Transgenerationnel from './pages/Transgenerationnel'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import LegalNotice from './pages/LegalNotice'
 
 // Admin imports
 import AdminLayout from './components/AdminLayout'
@@ -43,6 +45,8 @@ export default function App() {
                 <Route path="parcours" element={<Parcours />} />
                 <Route path="actualites" element={<Actualites />} />
                 <Route path="contact" element={<Contact />} />
+                <Route path="mentions-legales" element={<LegalNotice />} />
+                <Route path="politique-de-confidentialite" element={<PrivacyPolicy />} />
               </Route>
 
               {/* Admin routes - protected */}

@@ -149,6 +149,31 @@
   color: rgba(249, 245, 239, 0.35);
 }
 
+.footer__legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.9rem;
+  font-size: 0.78rem;
+  color: rgba(249, 245, 239, 0.55);
+}
+
+.footer__legal-links a,
+.footer__legal-links button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.footer__legal-links a:hover,
+.footer__legal-links button:hover {
+  color: var(--color-rose-light);
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .footer__top {

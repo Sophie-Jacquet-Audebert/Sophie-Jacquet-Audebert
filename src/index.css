@@ -313,3 +313,27 @@ img {
     font-size: 17px;
   }
 }
+
+/* ===== RGPD CONSENT ===== */
+.rgpd-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-top: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.rgpd-consent input {
+  width: 16px;
+  height: 16px;
+  margin-top: 0.25rem;
+  flex: 0 0 16px;
+  accent-color: #214f58;
+}
+
+.rgpd-consent a {
+  text-decoration: underline;
+}
